@@ -1,150 +1,82 @@
-# **Ankit Singh**
+<h1 align="center">Hi, I'm Ankit 👋</h1>
+<h3 align="center">Exploring where physical AI, agent productionization, finance, and hardware meet.</h3>
 
-**AI Engineer at Siemens** | Bengaluru, India
-*Building production-grade Agentic & Generative AI systems for industrial scale*
-
----
-
-## 🧠 **About Me**
-
-I’m an AI Engineer at Siemens, focused on designing and deploying intelligent systems for complex industrial environments. My work sits at the intersection of **Generative AI, Agentic Systems, and Physical AI**, where I translate cutting-edge research into production-ready deployments.
-
-With a B.Tech in Computer Science Engineering from the National Institute of Technology Meghalaya, I bring strong foundations in distributed systems and machine learning, complemented by hands-on experience building scalable AI infrastructure.
-
-I specialize in developing **RAG pipelines, multi-agent orchestration frameworks, and vision-language-action models** that power real-world automation, decision intelligence, and human-machine collaboration.
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=AI+Engineer;Physical+AI+%26+Agent+Productionization;Finance+%7C+Hardware+%7C+R%26D;Bengaluru%2C+India" alt="Typing SVG" />
+</p>
 
 ---
 
-## 🚀 **Areas of Focus**
+### 👋 The short version
 
-* **Generative AI** — Enterprise-scale LLM applications & workflow automation
-* **Agentic AI** — Multi-agent orchestration & autonomous decision systems
-* **Large Language Models** — Fine-tuning, evaluation, and tool integration
-* **Physical AI** — Vision-language-action models for robotics & automation
-* **Industrial AI** — AI deployment across manufacturing & engineering ecosystems
+I'm an AI Engineer based in Bengaluru, working on generative and agentic AI, the kind of systems where the failure modes are expensive and users don't have patience for hallucinations.
+
+With a background in Computer Science, I'm interested in applying AI across the space where physical AI, productionizing agents, finance, and hardware intersect, with a research and development bent rather than a purely applied one.
 
 ---
 
-## 🛠️ **Technical Proficiency**
+### 🔧 What I actually spend my time on
 
-### **AI / LLM & Agentic Stack**
-
-* LangGraph, Microsoft Agent Framework, Strands Agent
-* RAG architectures, HNSW indexing, retrieval optimization
-* LLM evaluation (RAGAS, OpenCompass, LM Eval Harness)
-* Vision-Language-Action models (OpenVLA, SmolVLM, GR00T)
-
-### **Frameworks & MLOps**
-
-* PyTorch, TensorFlow, Transformers
-* MLflow, Weights & Biases
-* Docker, Kubernetes
-* CI/CD for ML systems
-
-### **Backend & Infrastructure**
-
-* FastAPI, Node.js, Django, Flask
-* Next.js, Streamlit, Gradio
-* Microservices & distributed system design
-
-### **Databases & Retrieval**
-
-* Qdrant, Chroma, Cosmos DB
-* PostgreSQL, MongoDB, MySQL
-
-### **Cloud**
-
-* AWS, Azure (deployment, compute, agent hosting)
+- **Models that fit the job:** fine-tuning LLMs and vision-language-action models (OpenVLA, SmolVLM, GR00T) instead of leaning on generic off-the-shelf behavior
+- **Agents that actually ship:** multi-agent orchestration with LangGraph, Microsoft Agent Framework, and Strands, taken from working demo to something running unattended in production
+- **Scale, not just a working POC:** most of my time goes into architecting on **AWS and GCP**, the difference between a system that survives a demo and one that survives real traffic, real failures, and real cost constraints
+- **Making it all boring and reliable:** Docker, Kubernetes, MLflow, W&B, CI/CD, because a clever model that can't be deployed twice isn't actually clever
 
 ---
 
-## 🏢 **Professional Experience**
+### 🧪 Currently working on
 
-### **AI Engineer — Siemens (via Randstad)**
-
-**Bengaluru, India | Jun 2025 – Present**
-
-* Built production-grade RAG systems achieving **~70% latency reduction** via retrieval optimization & quantization
-* Designed multi-agent orchestration workflows for industrial AI automation
-* Deployed agent systems on AWS EC2 & enterprise infrastructure
-* Evaluated low-code agent platforms (n8n, Dify) for on-prem deployments
-* Fine-tuned vision-language-action models for robotic manipulation tasks
-* Contributed to Physical AI initiatives integrating LLM reasoning with robotics
+Fine-tuning models for specific tasks, deploying multi-agent systems that run in production rather than staying demos, and vision-language-action models for robotic manipulation, most of it architected on AWS and GCP with an eye on what actually scales and a research and development mindset behind the choices.
 
 ---
 
-### **Technical Intern — Siemens**
+### 🧠 Questions I find genuinely interesting
 
-**Oct 2024 – May 2025**
-
-* Developed multi-agent HazOp safety analysis system (under patent review)
-* Built supervisor-based agent frameworks with ~95% task accuracy
-* Architected RAG evaluation pipelines using RAGAS
-* Benchmarked LLMs for industrial NLP workloads
-* Designed autonomous research agents for regulatory & risk analysis
+- How does coordination *emerge* in multi-agent systems, rather than being hand-coded?
+- What does it actually take to move an agent system from a working demo to something running unattended in production?
+- How far can multimodal, embodied reasoning go before physical AI stops needing scripted behavior?
+- Where do AI-driven decision systems have real leverage in finance, and where do they just add noise?
+- What changes when AI has to reason about hardware constraints instead of pure software ones?
 
 ---
 
-## 🎓 **Education**
+### 🛠️ Stack, roughly in order of how often I touch it
 
-**National Institute of Technology Meghalaya**
-B.Tech — Computer Science & Engineering
-
-Focus Areas:
-
-* Artificial Intelligence
-* Distributed Systems
-* Machine Learning Systems
-
----
-
-## 🔬 **Research & Innovation Interests**
-
-* Emergent coordination in multi-agent systems
-* Autonomous industrial decision intelligence
-* Efficient fine-tuning & distillation of LLMs
-* Explainable & safe AI for high-risk environments
-* Multimodal reasoning & embodied AI
+```
+Languages     Python · JavaScript · C++ · C
+Agents        LangGraph · Microsoft Agent Framework · Strands Agent
+ML / DL       PyTorch · TensorFlow · Transformers · Fine-tuning
+Backend       FastAPI · Node.js · Django · Flask · Next.js
+Databases     PostgreSQL · MongoDB · MySQL
+Infra         Docker · Kubernetes · AWS · GCP
+MLOps         MLflow · Weights & Biases · CI/CD
+```
 
 ---
 
-## 🧰 **Tech Stack Snapshot**
-
-**Languages**: Python, JavaScript, C++, C
-**AI/ML**: PyTorch, TensorFlow, Transformers
-**Agents**: LangGraph, Microsoft Agent Framework
-**RAG**: Vector DBs, retrieval optimization
-**Cloud**: AWS, Azure
-**DevOps**: Docker, Kubernetes
-
----
-
-## 📊 **GitHub Analytics**
-
-![Profile Views](https://komarev.com/ghpvc/?username=0xAnkitSingh\&color=blue\&style=flat-square)
+### 📈 GitHub, in numbers
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=0xAnkitSingh&show_icons=true&theme=default&hide_border=true&count_private=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=0xAnkitSingh&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="165"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=0xAnkitSingh&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="165"/>
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=0xAnkitSingh&theme=default&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xAnkitSingh&layout=compact&theme=tokyonight&hide_border=true&count_private=true" alt="Most Used Languages" />
 </div>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xAnkitSingh&layout=compact&theme=default&hide_border=true&count_private=true" alt="Most Used Languages" />
-</div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=0xAnkitSingh&color=2F81F7&style=flat-square&label=profile+views" alt="Profile Views" />
+</p>
 
 ---
 
-## 📬 **Connect with Me**
+### 📬 Reach me
 
-* LinkedIn: linkedin.com/in/ankit-singhin
-* GitHub: github.com/0xAnkitSingh
-* Email: [singhankit1833@gmail.com](mailto:singhankit1833@gmail.com)
+<p align="center">
+  <a href="https://linkedin.com/in/ankit-singhin"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://github.com/0xAnkitSingh"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <a href="mailto:singhankit1833@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+</p>
 
----
-
-**Building AI systems that don’t just generate — but reason, collaborate, and act.**
-
----
+<p align="center"><i>If you've got an idea at the intersection of physical AI, agents, finance, or hardware, I'd love to chat over coffee.</i></p>
